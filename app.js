@@ -216,7 +216,7 @@ async function loadState() {
       repo: 'demo-workspace',
       framework: 'pytest-compatible',
       command: 'python3 examples/flaky_case.py',
-      cwd: '/workspace/products/agent-skill-ideas',
+      cwd: '.',
     });
     state.selectedId = created.investigation.id;
     return loadState();
@@ -427,7 +427,7 @@ function bind() {
       repo: 'local-workspace',
       framework: 'pytest',
       command: 'python3 examples/flaky_case.py',
-      cwd: '/workspace/products/agent-skill-ideas',
+      cwd: '.',
     });
     state.selectedId = created.investigation.id;
     toast('已创建调查');

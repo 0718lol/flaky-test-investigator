@@ -27,7 +27,7 @@ Flaky Test Investigator 是一个本地可运行的 flaky 调查工作台。它�
 首次打开会有一个示例调查：
 
 - 命令：`python3 examples/flaky_case.py`
-- 工作目录：`/workspace/products/agent-skill-ideas`
+- 工作目录：`.`（当前项目根目录）
 
 这个示例会根据 `FTI_SEED`、`FTI_CONCURRENCY`、`FTI_ORDER` 模拟一个不稳定失败，适合验证调查闭环。
 
